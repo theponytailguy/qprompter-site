@@ -208,6 +208,6 @@ async function copyText(text, message) {
   try { await navigator.clipboard.writeText(text); toast(message); }
   catch { toast('Copy unavailable. Select and copy the displayed text.'); }
 }
-$('copy-clone').addEventListener('click', () => copyText('git clone https://github.com/sachinsplanet/qprompter.git', 'Clone command copied.'));
+$('copy-clone').addEventListener('click', () => copyText('git clone https://github.com/theponytailguy/qprompter.git', 'Clone command copied.'));
 for (const button of document.querySelectorAll('.copy-url')) button.addEventListener('click', () => copyText('chrome://extensions', 'Chrome extensions address copied.'));
 resetWorkflow();

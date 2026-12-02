@@ -1,8 +1,8 @@
 # QPrompter site
 
-The promotional website for [QPrompter](https://github.com/sachinsplanet/qprompter), an MIT-licensed Chrome extension for queued AI chat workflows.
+The promotional website for [QPrompter](https://github.com/theponytailguy/qprompter), an MIT-licensed Chrome extension for queued AI chat workflows.
 
-[Visit the website](https://sachinsplanet.github.io/qprompter-site/)
+[Visit the website](https://theponytailguy.github.io/qprompter-site/)
 
 ## Develop locally
 
@@ -28,7 +28,7 @@ GitHub Pages serves the `main` branch from the repository root. Changes pushed t
 
 ## Contribute
 
-Fork this repository, make a focused change, and submit a pull request. Check the page on desktop and mobile. Keep product claims consistent with QPrompter's [product audit](https://github.com/sachinsplanet/qprompter/blob/main/PRODUCT-AUDIT.md), and clearly label simulated demo content.
+Fork this repository, make a focused change, and submit a pull request. Check the page on desktop and mobile. Keep product claims consistent with QPrompter's [product audit](https://github.com/theponytailguy/qprompter/blob/main/PRODUCT-AUDIT.md), and clearly label simulated demo content.
 
 ## License
 
